@@ -3,7 +3,6 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import axios from "axios";
 import AuthLayout from "./components/AuthLayout";
-import agentAuthImage from "../../assets/agent-auth-image.png";
 import { InlineSpinner } from "../../components/loading";
 import { API_BASE_URL } from "../../config";
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -95,7 +94,6 @@ export default function AgentRegister({ onBack }) {
       switchText="Already have an account?"
       switchLink="/agent/login"
       switchLabel="Sign in"
-      image={agentAuthImage}
     >
       {success && (
         <div className="auth-alert auth-alert--success">

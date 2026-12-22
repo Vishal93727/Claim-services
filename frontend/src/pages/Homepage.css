@@ -3,7 +3,10 @@
 }
 
 .homepage-navbar-logo {
-  object-fit: contain;
+  color: #1f4b99;
+  font-size: 1.65rem;
+  font-weight: 700;
+  line-height: 1;
 }
 
 .homepage-navbar-toggle {
@@ -91,7 +94,7 @@
 
 @media (max-width: 575.98px) {
   .homepage-navbar-logo {
-    height: 34px !important;
+    font-size: 1.4rem;
   }
 
   .homepage-hero {

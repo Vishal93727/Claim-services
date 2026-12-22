@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import AuthLayout from "./components/AuthLayout";
-import agentAuthImage from "../../assets/agent-auth-image.png";
 import { InlineSpinner } from "../../components/loading";
 import { API_BASE_URL } from "../../config";
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -58,7 +57,6 @@ export default function AgentLogin() {
     <AuthLayout
       title="Agent Sign In"
       subtitle="Access your client management dashboard"
-      image={agentAuthImage}
     >
       {error && (
         <div className="auth-alert auth-alert--error">

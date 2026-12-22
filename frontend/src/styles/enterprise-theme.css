@@ -62,9 +62,9 @@
   color: var(--primary);
   text-decoration: none;
   letter-spacing: -0.01em;
-  margin-left: 9rem;
+  margin-left: 0;
   display: inline-flex;
-  align-self: flex-start;
+  align-self: center;
 }
 
 /* Header */
@@ -159,14 +159,34 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 3rem;
+  color: #f7fbf9;
+  background: linear-gradient(145deg, #164b45, #256b5c 55%, #8b6a36);
 }
 
-.auth-page__image {
-  width: 110%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  margin-right: 80px;
+.auth-page__visual-copy {
+  max-width: 34rem;
+}
+
+.auth-page__visual-copy span {
+  color: #c4e6d9;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.auth-page__visual-copy h2 {
+  max-width: 10ch;
+  margin: 1.25rem 0;
+  font-size: 3.5rem;
+  line-height: 1.05;
+}
+
+.auth-page__visual-copy p {
+  max-width: 34ch;
+  margin: 0;
+  color: #e0eee8;
+  font-size: 1.05rem;
+  line-height: 1.6;
 }
 
 /* Form Field Styles */
@@ -559,11 +579,12 @@
     padding-top: max(1.25rem, env(safe-area-inset-top));
   }
 
-  .auth-page__image {
-    width: 100%;
-    height: 100%;
-    margin-right: 0;
-    object-position: center 28%;
+  .auth-page__visual {
+    padding: 2rem 1.5rem;
+  }
+
+  .auth-page__visual-copy h2 {
+    font-size: 2rem;
   }
 
   .auth-page__brand {

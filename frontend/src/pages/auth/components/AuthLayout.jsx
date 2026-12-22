@@ -1,6 +1,5 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import logoImage from "../../../assets/logo-img.png";
 
 /**
  * AuthLayout – Shared layout for all authentication pages
@@ -15,8 +14,7 @@ export default function AuthLayout({
   switchLabel = "",
   footerText = "",
   footerLink = "",
-  footerLabel = "",
-  image = ""
+  footerLabel = ""
 }) {
   return (
     <div className="auth-page">
@@ -24,14 +22,7 @@ export default function AuthLayout({
       <div className="auth-page__form">
         {/* Brand */}
         <Link to="/" className="auth-page__brand">
-          <img
-            src={logoImage}
-            alt="InsurAI"
-            style={{
-              height: "40px",
-              width: "auto",
-            }}
-          />
+          InsurAI
         </Link>
         <div className="auth-page__form-inner">
 
@@ -71,13 +62,11 @@ export default function AuthLayout({
 
       {/* Right Column - Image Panel */}
       <div className="auth-page__visual">
-        {image && (
-          <img 
-            src={image} 
-            alt="Insurance illustration" 
-            className="auth-page__image"
-          />
-        )}
+        <div className="auth-page__visual-copy">
+          <span>INSURAI PLATFORM</span>
+          <h2>Protection, built around you.</h2>
+          <p>One secure workspace for every stage of your insurance journey.</p>
+        </div>
       </div>
     </div>
   );

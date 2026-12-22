@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import AuthLayout from "./components/AuthLayout";
-import empAuthImage from "../../assets/admin-auth-image.png";
 import "bootstrap/dist/css/bootstrap.min.css";
 
 const initialForm = {
@@ -64,7 +63,6 @@ const AdminRegister = () => {
       switchText="Already have an account?"
       switchLink="/admin/login"
       switchLabel="Sign in"
-      image={empAuthImage}
     >
       {message && (
         <div className="auth-alert auth-alert--success">

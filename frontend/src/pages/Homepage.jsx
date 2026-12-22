@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { useNavigate } from "react-router-dom";
-import logoImage from "../assets/logo-img.png";
 import "./Homepage.css";
 
 /**
@@ -215,15 +214,7 @@ const Homepage = () => {
               cursor: "pointer",
             }}
           >
-            <img
-              src={logoImage}
-              alt="InsurAI"
-              className="homepage-navbar-logo"
-              style={{
-                height: "40px",
-                width: "auto",
-              }}
-            />
+            <span className="homepage-navbar-logo">InsurAI</span>
           </button>
           <button
             className="homepage-navbar-toggle"
@@ -917,7 +908,7 @@ const Homepage = () => {
           <div className="row g-4 mb-4">
             <div className="col-lg-4">
               <div className="d-flex align-items-center gap-2 mb-3">
-                <img src={logoImage} alt="InsurAI" style={{ height: "32px", width: "auto" }} />
+                <span className="homepage-navbar-logo">InsurAI</span>
               </div>
               <p style={{ color: palette.muted, fontSize: "1rem", lineHeight: 1.6 }}>
                 Corporate Insurance Automation Platform

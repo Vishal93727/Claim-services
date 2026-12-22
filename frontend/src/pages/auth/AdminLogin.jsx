@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import AuthLayout from "./components/AuthLayout";
-import empAuthImage from "../../assets/admin-auth-image.png";
 import { InlineSpinner } from "../../components/loading";
 import { API_BASE_URL } from "../../config";
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -61,7 +60,6 @@ export default function AdminLogin() {
       switchText="Need employee access?"
       switchLink="/employee/login"
       switchLabel="Employee login"
-      image={empAuthImage}
     >
       {error && (
         <div className="auth-alert auth-alert--error">

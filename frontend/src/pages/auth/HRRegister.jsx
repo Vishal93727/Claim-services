@@ -4,7 +4,6 @@ import { Link } from "react-router-dom";
 import axios from "axios";
 import { API_BASE_URL } from "../../config";
 import AuthLayout from "./components/AuthLayout";
-import empAuthImage from "../../assets/hr-auth-image.png";
 import { InlineSpinner } from "../../components/loading";
 import "bootstrap/dist/css/bootstrap.min.css";
 
@@ -124,7 +123,6 @@ export default function HrRegister({ onBack }) {
       switchText="Already have an account?"
       switchLink="/hr/login"
       switchLabel="Sign in"
-      image={empAuthImage}
     >
       {success && (
         <div className="auth-alert auth-alert--success">

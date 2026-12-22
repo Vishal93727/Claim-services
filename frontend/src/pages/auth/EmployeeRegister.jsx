@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import AuthLayout from "./components/AuthLayout";
-import empAuthImage from "../../assets/emp-auth-image.png";
 import API from "../../api";
 import { InlineSpinner } from "../../components/loading";
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -172,7 +171,6 @@ export default function EmployeeRegister() {
       switchText="Already have an account?"
       switchLink="/employee/login"
       switchLabel="Sign in"
-      image={empAuthImage}
     >
       {alert.text && (
         <div className={`auth-alert ${alert.tone === "success" ? "auth-alert--success" : "auth-alert--error"}`}>

@@ -4,7 +4,6 @@ import { useNavigate, Link } from "react-router-dom";
 import axios from "axios";
 import { API_BASE_URL } from "../../config";
 import AuthLayout from "./components/AuthLayout";
-import empAuthImage from "../../assets/emp-auth-image.png";
 import { InlineSpinner } from "../../components/loading";
 import "bootstrap/dist/css/bootstrap.min.css";
 
@@ -141,7 +140,6 @@ export default function EmployeeLogin() {
       switchText="Don't have an account?"
       switchLink="/employee/register"
       switchLabel="Sign up"
-      image={empAuthImage}
     >
       {error && (
         <div className="auth-alert auth-alert--error">
